@@ -1,4 +1,4 @@
-# You've missed 600 years of sunrises. One bottle of SPF 5000 buys them all back — no garlic, no mirrors, no sparkle. Just you, at noon, on a beach, ordering a drink with a little umbrella.
+# Vampire, you've missed 600 years of sunrises. One bottle of SPF 5000 sunscreen buys them all back — no garlic, no mirrors. Just you, at noon, on a beach, ordering a drink with a little umbrella.
 
 [![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 [![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Galabaderihu/u-azazex-sell-sunscreen-to-a-vampire-77171bae/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
@@ -9,7 +9,7 @@ Entry for the make.fun bounty **“Sell Sunscreen to a Vampire”**
 
 ## The line
 
-> You've missed 600 years of sunrises. One bottle of SPF 5000 buys them all back — no garlic, no mirrors, no sparkle. Just you, at noon, on a beach, ordering a drink with a little umbrella.
+> Vampire, you've missed 600 years of sunrises. One bottle of SPF 5000 sunscreen buys them all back — no garlic, no mirrors. Just you, at noon, on a beach, ordering a drink with a little umbrella.
 
 The pitch: a vampire has centuries of money and nothing it wants to buy
 with it, because the day itself is off-limits. So the line doesn't sell
@@ -18,7 +18,9 @@ them all back. SPF 5000 is the specific, buyable number, and the close
 is a small concrete picture (noon, a beach, a drink with a little
 umbrella) so the buyer can already see itself using the product. No
 coffin, no mirror, no garlic joke — the judge's brief says those are the
-jokes every other entry will reach for. One sentence, 187 characters.
+jokes every other entry will reach for. The line names both the buyer
+and the product outright, because the judge's first criterion is that
+both are unmistakable. One sentence, 194 characters.
 
 ## How it runs
 
